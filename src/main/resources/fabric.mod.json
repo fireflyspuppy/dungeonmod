@@ -1,0 +1,20 @@
+{
+    "schemaVersion": 1,
+    "id": "dungeonmod",
+    "version": "${version}",
+    "name": "地下城探索",
+    "description": "在主世界中探索多种主题的遗迹，挑战强化怪物，搜刮宝藏",
+    "authors": ["zyhandfirefly"],
+    "contact": {},
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.dungeonmod.dungeonmod.DungeonMod"]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.0",
+        "minecraft": "~1.21.1",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
