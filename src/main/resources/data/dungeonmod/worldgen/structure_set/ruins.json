@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "dungeonmod:ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 28,
+    "salt": 183746291
+  }
+}
